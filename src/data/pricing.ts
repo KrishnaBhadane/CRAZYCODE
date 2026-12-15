@@ -3,7 +3,7 @@ export const packages = [
   {
     id: "frontend",
     name: "Frontend",
-    price: 12000,
+    price: 8000,
     description: "A distinctive website for your business, portfolio, or next idea.",
     features: ["Up to 3 simple pages", "Responsive UI and light interactions", "Basic on-page SEO setup", "2 rounds of design refinements", "Source code and deployment guidance"],
     scope: "For a presentation website. Accounts, databases, and custom backend features are separate.",
@@ -12,7 +12,7 @@ export const packages = [
   {
     id: "fullstack",
     name: "Full stack",
-    price: 35000,
+    price: 16000,
     description: "A focused web app with a frontend and the logic behind it.",
     features: ["Up to 3 core app screens", "Basic sign-in and user accounts", "Database and one core workflow", "A simple admin view", "Source code and deployment guidance"],
     scope: "For a small, clearly scoped app. Payments, complex roles, and larger integrations need a custom quote.",
