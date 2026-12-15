@@ -1,5 +1,3 @@
-// Shared studio details, navigation, and user-supplied figures.
-
 export interface NavLink {
   label: string;
   href: string;
@@ -7,38 +5,44 @@ export interface NavLink {
 
 export interface SiteConfig {
   name: string;
+  tagline: string;
+  shortTagline: string;
   description: string;
-  logo: string; // path relative to /public
+  logo: string;
   nav: NavLink[];
   socials: { label: string; href: string }[];
-  impact: { value: number; suffix: string; label: string; note: string }[];
-  contact: { email: string; phone: string };
+  contact: { email: string; phone: string; location: string };
 }
 
 const site: SiteConfig = {
-  name: "Kreepycode",
+  name: "KreepyCode",
+  tagline: "A LITTLE KREEPY. A LOT OF WOW.",
+  shortTagline: "Independent Web Development Studio",
   description:
-    "Kreepycode is an independent web design and development studio creating responsive websites, full-stack web apps, and thoughtful digital experiences.",
+    "KreepyCode is an independent web development studio building modern websites, thoughtful interfaces, and full-stack web applications for businesses, startups, and individuals.",
   logo: "/images/ghost.svg",
   nav: [
-    { label: "About",    href: "#about"    },
-    { label: "Projects", href: "#projects" },
+    { label: "Home", href: "#hero" },
+    { label: "About", href: "#about" },
     { label: "Services", href: "#services" },
-    { label: "Pricing",  href: "#pricing"  },
-    { label: "Contact",  href: "#contact"  },
-  ],
-  // Figures supplied by the studio; keep these in sync with completed work.
-  impact: [
-    { value: 10, suffix: "+", label: "Projects", note: "From an idea to a place on the internet." },
-    { value: 3, suffix: "+", label: "Districts reached", note: "Local connections. A wider creative footprint." },
+    { label: "Our Work", href: "#projects" },
+    { label: "Process", href: "#process" },
+    { label: "Contact", href: "#contact" },
   ],
   contact: {
     email: "krishnabhadane0@gmail.com",
     phone: "+917721809430",
+    location: "Maharashtra, India · Working Worldwide",
   },
   socials: [
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/krushna-bhadane-015963386/" },
-    { label: "GitHub", href: "https://github.com/KrishnaBhadane" },
+    {
+      label: "LinkedIn",
+      href: "https://www.linkedin.com/in/krushna-bhadane-015963386/",
+    },
+    {
+      label: "GitHub",
+      href: "https://github.com/KrishnaBhadane",
+    },
   ],
 };
 

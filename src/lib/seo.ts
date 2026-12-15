@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import site from "@/data/site";
 
 export const siteUrl = new URL(process.env.SITE_URL || "https://kreepycode.vercel.app");
-const title = `${site.name} | Freelance Web Design & Development`;
+const title = `${site.name} — Web Development & Full-Stack Studio`;
 const image = {
   url: "/images/social-card.png",
   width: 1200,
   height: 630,
-  alt: "Kreepycode — independent web and design studio",
+  alt: "KreepyCode — A Little Kreepy. A Lot of Wow.",
 };
 
 export const siteMetadata: Metadata = {
@@ -15,8 +15,19 @@ export const siteMetadata: Metadata = {
   title: { default: title, template: `%s | ${site.name}` },
   description: site.description,
   applicationName: site.name,
+  keywords: [
+    "KreepyCode",
+    "web development studio",
+    "custom website design",
+    "full-stack web applications",
+    "frontend development",
+    "website redesign",
+    "performance optimisation",
+  ],
   verification: {
-    google: process.env.GOOGLE_SITE_VERIFICATION || "7BHIMtqSsLtzdWNo5mfjGuPvZIPKGOK1yifmGIxXBZY",
+    google:
+      process.env.GOOGLE_SITE_VERIFICATION ||
+      "7BHIMtqSsLtzdWNo5mfjGuPvZIPKGOK1yifmGIxXBZY",
   },
   authors: [{ name: site.name }],
   creator: site.name,

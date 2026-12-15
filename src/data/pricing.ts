@@ -1,30 +1,45 @@
-// Starter quotes for limited scopes. Confirm the final price after reviewing the brief.
+// Verified against the live KreepyCode website (kreepycode.vercel.app) and commit 50d86e2.
+// Final pricing always depends on agreed project scope and requirements.
 export const packages = [
   {
     id: "frontend",
-    name: "Frontend",
+    name: "Frontend Website",
     price: 8000,
-    description: "A distinctive website for your business, portfolio, or next idea.",
-    features: ["Up to 3 simple pages", "Responsive UI and light interactions", "Basic on-page SEO setup", "2 rounds of design refinements", "Source code and deployment guidance"],
-    scope: "For a presentation website. Accounts, databases, and custom backend features are separate.",
-    action: "Let’s build your website",
+    badge: "Presentation & Business Sites",
+    description:
+      "A fast, responsive website built for businesses, portfolios, and founders who want a sharp online presence.",
+    features: [
+      "Up to 3 core custom-designed pages",
+      "Responsive layout across desktop, tablet & mobile",
+      "Refined interactions & technical on-page SEO setup",
+      "2 structured rounds of design refinements",
+      "Complete source code & deployment guidance",
+    ],
+    scope:
+      "Ideal for presentation and business websites. User accounts, databases, and custom backend logic are scoped separately.",
+    action: "Start a Frontend Project",
+    projectType: "Business website",
   },
   {
     id: "fullstack",
-    name: "Full stack",
+    name: "Full-Stack Website",
     price: 16000,
-    description: "A focused web app with a frontend and the logic behind it.",
-    features: ["Up to 3 core app screens", "Basic sign-in and user accounts", "Database and one core workflow", "A simple admin view", "Source code and deployment guidance"],
-    scope: "For a small, clearly scoped app. Payments, complex roles, and larger integrations need a custom quote.",
-    action: "Let’s discuss your app",
+    badge: "Web Apps & Custom Workflows",
+    description:
+      "A focused full-stack web application combining custom UI with authentication, database, and backend logic.",
+    features: [
+      "Up to 3 core application screens",
+      "User sign-in, accounts & session security",
+      "Structured database & core application workflow",
+      "Clean admin or management view",
+      "Complete source code & deployment guidance",
+    ],
+    scope:
+      "Built for clearly scoped MVPs and focused apps. Payment gateways, multi-role permissions, or large integrations are quoted by scope.",
+    action: "Discuss a Full-Stack Build",
+    projectType: "Full-stack web application",
   },
 ] as const;
 
 export const hourlyRate = 750;
 export const formatPrice = (amount: number) => `₹${amount.toLocaleString("en-IN")}`;
-
-export const projectGuide = [
-  { title: "What is frontend?", description: "The part people see and use: pages, buttons, layouts, and interactions. Choose it for a portfolio, landing page, or business website that doesn’t need its own login or database." },
-  { title: "What is full stack?", description: "The frontend plus the behind-the-scenes logic and data storage. Choose it for a booking tool, member portal, dashboard, or a small app where people sign in and save information." },
-  { title: "What counts as project work?", description: "Focused help with an existing build: fixing a bug, adding a screen, connecting an API, improving accessibility, or speeding up a page. We agree on the task and estimated hours first." },
-];

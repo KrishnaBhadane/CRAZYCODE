@@ -1,9 +1,19 @@
 import localFont from "next/font/local";
 
-export const poster = localFont({
-  src: "../../public/fonts/anton.woff2",
-  variable: "--font-poster",
-  weight: "400",
+export const display = localFont({
+  src: [
+    {
+      path: "../../public/fonts/newsreader.woff2",
+      weight: "400 500",
+      style: "normal",
+    },
+    {
+      path: "../../public/fonts/newsreader-italic.woff2",
+      weight: "400",
+      style: "italic",
+    },
+  ],
+  variable: "--font-display",
   display: "swap",
 });
 

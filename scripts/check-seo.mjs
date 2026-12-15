@@ -19,7 +19,7 @@ assert.equal(canonicals.length, 1, "There must be one canonical URL");
 const canonical = attribute(canonicals[0], "href");
 const origin = new URL(canonical);
 assert.equal(origin.protocol, "https:");
-assert.match(html, /<title>[^<]*Kreepycode[^<]*<\/title>/);
+assert.match(html, /<title>[^<]*KreepyCode[^<]*<\/title>/i);
 assert.ok(meta("description")?.length > 50, "Include a useful description");
 assert.equal(meta("robots"), "index, follow");
 assert.equal(meta("og:url"), canonical);
@@ -46,7 +46,11 @@ assert.ok(robots.includes(new URL("/sitemap.xml", origin).href));
 assert.deepEqual([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => new URL(match[1]).href), [origin.href]);
 assert.equal((html.match(/<h1\b/g) || []).length, 1);
 const heading = html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1].replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
-assert.equal(heading, "A LITTLE KREEPY. A LOT OF WOW.", "Crawlers should get one readable headline");
+assert.equal(
+  heading,
+  "WE BUILD DIGITAL EXPERIENCES THAT MOVE BUSINESSES FORWARD.",
+  "Crawlers should get one readable headline"
+);
 
 const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]));
 for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.has(id), `Missing anchor: ${id}`);

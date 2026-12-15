@@ -1,34 +1,36 @@
-import SocialRail from "@/components/layout/SocialRail";
-import ScrollMotion from "@/components/visuals/ScrollMotion";
 import StructuredData from "@/components/seo/StructuredData";
-import Header   from "@/components/layout/Header";
-import Footer   from "@/components/layout/Footer";
-import Hero     from "@/components/sections/Hero";
-import About    from "@/components/sections/About";
-import CrossingStrips from "@/components/visuals/CrossingStrips";
-import Projects from "@/components/sections/Projects";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
+import Hero from "@/components/sections/Hero";
+import BuildSelector from "@/components/sections/BuildSelector";
+import About from "@/components/sections/About";
 import Services from "@/components/sections/Services";
-import Pricing  from "@/components/sections/Pricing";
-import Contact  from "@/components/sections/Contact";
+import WhyKreepyCode from "@/components/sections/WhyKreepyCode";
+import Projects from "@/components/sections/Projects";
+import Process from "@/components/sections/Process";
+import Pricing from "@/components/sections/Pricing";
+import Contact from "@/components/sections/Contact";
+import FAQ from "@/components/sections/FAQ";
+import FinalCTA from "@/components/sections/FinalCTA";
 
 export default function Home() {
   return (
     <>
       <StructuredData />
       <Header />
-      <SocialRail />
-      <ScrollMotion />
 
-      <main id="main-content">
+      <main id="main-content" className="flex-1">
         <Hero />
-        <div className="page-overlay">
+        <BuildSelector />
         <About />
-        <CrossingStrips />
-        <Projects />
         <Services />
+        <WhyKreepyCode />
+        <Projects />
+        <Process />
         <Pricing />
         <Contact />
-        </div>
+        <FAQ />
+        <FinalCTA />
       </main>
 
       <Footer />
